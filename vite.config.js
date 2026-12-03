@@ -7,5 +7,6 @@ export default defineConfig({
   build: {
     target: 'es2020',
     cssCodeSplit: false,
+    assetsInlineLimit: 20000, // keeps the small logo inside the bundle
   },
 })

@@ -1,24 +1,8 @@
-import { useId } from 'react'
+import logoUrl from '../assets/logo.png'
 
-// Geometric "C" mark: an open ring with a circuit-node terminal and an inner core.
-export function LogoMark({ size = 36 }) {
-  const id = useId()
-  return (
-    <svg width={size} height={size} viewBox="0 0 48 48" fill="none" aria-hidden="true">
-      <defs>
-        <linearGradient id={`${id}-g`} x1="6" y1="6" x2="42" y2="42" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#38bdf8" />
-          <stop offset="0.55" stopColor="#6366f1" />
-          <stop offset="1" stopColor="#8b5cf6" />
-        </linearGradient>
-      </defs>
-      <rect x="1" y="1" width="46" height="46" rx="13" fill="#0a1030" stroke="rgba(148,163,255,0.25)" />
-      <path d="M34 15.5H25.5a8.5 8.5 0 0 0 0 17H34" stroke={`url(#${id}-g)`} strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="34" cy="15.5" r="3.2" fill="#38bdf8" />
-      <circle cx="34" cy="32.5" r="3.2" fill="#8b5cf6" />
-      <circle cx="25.5" cy="24" r="2" fill="#e8ebff" />
-    </svg>
-  )
+// Brand mark (hexagon with CT) from src/assets/logo.png. Replace that file to change the logo everywhere.
+export function LogoMark({ size = 48 }) {
+  return <img src={logoUrl} width={size} height={size} alt="" aria-hidden="true" decoding="async" className="block" />
 }
 
 export default function Logo({ className = '' }) {

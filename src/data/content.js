@@ -84,7 +84,7 @@ export const serviceOptions = [
 ]
 
 export const contactInfo = {
-  email: { value: 'anandyadav012003@gmail.com', href: 'mailto:anandyadav012003@gmail.com' },
+  email: { value: 'circunixtech@gmail.com', href: 'mailto:circunixtech@gmail.com' },
   phones: [
     { value: '9977014294', href: 'tel:+919977014294' },
     { value: '9753328223', href: 'tel:+919753328223' },
@@ -95,7 +95,7 @@ export const contactInfo = {
 
 // Inquiries are delivered here. WhatsApp number is in international format, digits only (91 = India).
 export const inquiryDelivery = {
-  email: 'anandyadav012003@gmail.com',
+  email: 'circunixtech@gmail.com',
   whatsappNumber: '919977014294',
 }
 
